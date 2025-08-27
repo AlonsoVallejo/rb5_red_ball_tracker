@@ -12,7 +12,7 @@ def main():
     Main application loop:
     - Captures frames from the camera
     - Applies red color mask
-    - Finds and tracks the largest red ball contour
+    - Finds and tracks the largest red point contour
     - Draws overlays and status labels
     - Displays the result in a window
     - Exits on 'q' key or camera failure
@@ -33,14 +33,14 @@ def main():
         if center is None:
             cv2.putText(
                 frame,
-                "Ball not detected",
+                "point not detected",
                 (10, 30),
                 cv2.FONT_HERSHEY_SIMPLEX,
                 0.7,
                 (0, 0, 255),
                 2
             )
-        cv2.imshow("Red Ball Tracker", frame)
+        cv2.imshow("Red point Tracker", frame)
 
         if cv2.waitKey(1) & 0xFF == ord('q'):
             break

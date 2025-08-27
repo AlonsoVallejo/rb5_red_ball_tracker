@@ -1,12 +1,12 @@
-# Red Ball Tracker (Raspberry Pi + Python)
+# Red point Tracker (Raspberry Pi + Python)
 
-This project detects and tracks a small red ball in real-time using a USB webcam (Logitech C920) connected to a Raspberry Pi 5. It uses OpenCV for image processing and Python for modular development.
+This project detects and tracks a small red point in real-time using a USB webcam (Logitech C920) connected to a Raspberry Pi 5. It uses OpenCV for image processing and Python for modular development.
 
 ## Features
 - Real-time video capture
 - HSV-based red color filtering
 - Contour detection and tracking
-- Visual overlay of detected ball and status
+- Visual overlay of detected point and status
 
 ## Hardware Requirements
 - **Raspberry Pi 5** (active cooling recommended)
@@ -22,8 +22,8 @@ This project detects and tracks a small red ball in real-time using a USB webcam
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/red_ball_tracker.git
-cd red_ball_tracker
+git clone https://github.com/yourusername/red_point_tracker.git
+cd red_point_tracker
 ```
 
 ### 2. Create a virtual environment
@@ -51,8 +51,8 @@ python main.py
 ## Usage
 
 - The application window will open and start displaying the camera feed.
-- If a red ball is detected, its position will be shown.
-- If no ball is detected, a "Ball not detected" label will appear in the top-left corner.
+- If a red point is detected, its position will be shown.
+- If no point is detected, a "point not detected" label will appear in the top-left corner.
 - Press **'q'** to exit the application.
 
 ## Troubleshooting
